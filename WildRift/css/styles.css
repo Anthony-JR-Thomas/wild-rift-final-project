@@ -1,0 +1,162 @@
+/* CSS Reset */
+
+body, header, nav, main, footer, h1, ul {
+
+margin: 0;
+
+padding: 0;
+
+border: 0;
+
+}
+/* Style rule for box sizing applies to all elements */
+
+* {
+box-sizing: border-box;
+
+}
+
+/* Hide tab-desk class */
+
+.tab-desk, #menu-links {
+
+display: none;
+
+}
+/* Style rules for header content */
+
+header {
+
+text-align: center;
+
+font-size: 1.5em;
+
+color: #373684;
+
+}
+
+
+
+header h1 {
+
+font-family: "DM Serif Display", serif;
+
+}
+/* Style rules for navigation area */
+
+nav {
+
+background-color: #373684;
+
+}
+
+.mobile-nav a {
+    color: #fff;
+    text-align: center;
+    font-size: 2em;
+    text-decoration: none;
+    padding: 3%;
+    display: block;
+}
+
+.mobile-nav a.menu-icon {
+    display: block;
+    position: absolute;
+    right: 0; 
+    top: 0;  
+}
+  
+.menu-icon div {
+    height: 50px;
+    width: 50px;
+    background-color: #373684;
+}
+
+nav ul {
+
+list-style-type: none;
+
+text-align: center;
+
+}
+
+
+
+nav li {
+
+display: block;
+
+font-size: 2em;
+
+border-top: 1px solid #e5e9fc;
+
+}
+
+
+
+nav li a {
+
+display: block;
+
+color: #fff;
+
+text-align: center;
+
+padding: 0.5em 1em;
+
+text-decoration: none;
+
+}
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 550px), print {
+    /* Tablet Viewport: Show tab-desk class, hide mobile class */  
+	.tab-desk {
+    	display: block;
+	} 
+	.mobile, .mobile-nav {
+    	display: none;  
+	} 
+	/* Tablet Viewport: Style rule for header content */  
+	header h1 {
+		margin: 0;
+		padding: 0;
+		font-size: 2em;
+	}   
+	span.tab-desk {
+    	display: inline;
+	}
+	nav li a {
+		padding-top: 0.25em;
+		padding-bottom: 0.25em;
+		padding-left: 0.5em;
+		padding-right: 0.5em;
+	}
+	/* Tablet Viewport: Style rules for nav area */
+	nav li {
+		border-top: none;
+		display: inline-block;
+		font-size: 1.5em;
+		border-right: 1px solid #e5e9fc;
+    }
+}
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 769px), print {
+    /* Desktop Viewport: Style rule for header */
+	header {
+		padding: 2%;
+	}
+	/* Desktop Viewport: Style rules for nav area */
+	nav li a {
+		padding-top: 0.5em;
+		padding-bottom: 0.5em;
+		padding-left: 1.5em;
+		padding-right: 1.5em;
+	}
+}
+/* Media Query for Print */
+@media print {
+	body {
+		background-color: #fff;
+		color: #000;
+	}
+}
