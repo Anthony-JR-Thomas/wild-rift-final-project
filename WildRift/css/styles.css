@@ -1,8 +1,19 @@
 /* CSS Reset */
-body, header, nav, main, footer, h1, ul {
+body, header, nav, main, footer, h1, ul, img {
 	margin: 0;
 	padding: 0;
 	border: 0;
+}
+
+/* Style rules for images */
+img {
+	max-width: 100%;
+	display: block;
+}
+.tab-desk img, .tier-list img {
+	width: 800px;
+	height: auto;
+	margin: 20px auto;
 }
 
 /* Style rule for box sizing applies to all elements */
@@ -85,6 +96,7 @@ main {
 
 main p {
 	font-size: 1.25em;
+	text-align: center;
 }
 
 /* Style rules for footer content */
@@ -102,7 +114,6 @@ footer a {
     display: inline-block;
 	padding: 4%; 
 }
-
 /* Media Query for Tablet Viewport */
 @media screen and (min-width: 550px), print {
     /* Tablet Viewport: Show tab-desk class, hide mobile class */  
@@ -135,7 +146,7 @@ footer a {
 		border-right: 1px solid #e5e9fc;
     }
 	/* Tablet Viewport: Style rules for footer area */ 
-	.copyright {
+	.notice {
 		float: left;  
 		width: 65%; 
 	}
