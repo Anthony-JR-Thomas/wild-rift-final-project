@@ -10,7 +10,7 @@ img {
 	max-width: 100%;
 	display: block;
 }
-.tab-desk img, .tier-list img, .champion-image img, .wr-map img, .phone-comparison img {
+.tab-desk img, .tier-list img, .champion-image img, .wr-map img, .phone-comparison img, .rank1-profile img {
 	width: 800px;
 	height: auto;
 	margin: 20px auto;
