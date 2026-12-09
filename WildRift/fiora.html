@@ -41,9 +41,53 @@
         </ul>
     </nav>
     <!-- Main Content -->
-    <main>
+    <main id="content">
         <p><a href="champions.html">Back to Champions Tier List</a></p>
-        <p>Welcome to the page all about Fiora!</p>
+        <div class="champion-image">
+            <img src="images/fiora-poster.jpg" alt="image of Project: Fiora">
+        </div>
+        <div class="welcome">
+            <p>Welcome to the page all about Fiora!</p>
+        </div>
+        <div class="grid">
+            <aside><p>The videos below display Fiora's abilities and passive.</p></aside>
+            <figure>
+                <video controls>
+                    <source src="media/pvideo.mp4" type="video/mp4">
+                    <p>Your browser does not support the video element.</p>
+                </video>
+                <figcaption>Fiora's Passive Ability</figcaption>
+            </figure>
+            <figure>
+                <video controls>
+                    <source src="media/qvideo.mp4" type="video/mp4">
+                    <p>Your browser does not support the video element.</p>
+                </video>
+                <figcaption>Fiora's First Ability</figcaption>
+            </figure>
+            <figure>
+                <video controls>
+                    <source src="media/wvideo.mp4" type="video/mp4">
+                    <p>Your browser does not support the video element.</p>
+                </video>
+                <figcaption>Fiora's Second Ability</figcaption>
+            </figure>
+            <figure>
+                <video controls>
+                    <source src="media/evideo.mp4" type="video/mp4">
+                    <p>Your browser does not support the video element.</p>
+                </video>
+                <figcaption>Fiora's Third Ability</figcaption>
+            </figure>
+            <figure class="position">
+                <video controls>
+                    <source src="media/rvideo.mp4" type="video/mp4">
+                    <p>Your browser does not support the video element.</p>
+                </video>
+                <figcaption>Fiora's Ultimate Ability</figcaption>
+            </figure>
+        </div>
+
         <p>Below is a tier list of Fiora's best matchups in the Baron Lane.</p>
         <div class="tier-list">
             <img src="images/fiora-matchups-tierlist.png" alt="tier list of Fiora matchups">
@@ -68,7 +112,7 @@
                     <th>Grasp of the Undying, Demolish, Second Wind, Overgrowth, and Legend: Haste</th>
                     <th>Hullbreaker -> choice of boots depends on Malphite's teammates damage type (AD or AP) -> Sterak's Gage</th>
                     <th>Flash + Teleport</th>
-                    <th>Malphite is often seen as Fiora's biggest counter, but he doesn't have any kill-pressure after stacking health with grasp of the undying and items.</th>
+                    <th>Malphite is often seen as Fiora's biggest counter-pick, but he doesn't have any kill-pressure after Fiora stacks health from grasp of the undying and items.</th>
                 </tr>
                 <tr>
                     <!-- Row 3 -->
@@ -76,23 +120,39 @@
                      <th>Grasp of the Undying, Demolish, Second Wind, Overgrowth, and Legend: Haste</th>
                      <th>Plated Steelcaps -> Hullbreaker -> Sterak's Gage -> Armored Advance</th>
                      <th>Flash + Ghost</th>
-                     <th>Darius deals a lot of damage, so play safe until you have armor and try to parry his second ability's stun or his ultimate damage.</th>
+                     <th>Darius deals a lot of damage, so play safe until you have armor and try to parry his third ability's stun or his ultimate's damage.</th>
                 </tr>
                 <tr>
                     <!-- Row 4 -->
                     <th>Gnar <img src="images/gnar-icon.png" alt="image of Gnar"></th>
+                    <th>Empowerment, Brutal, Coup de Grace, Legend: Alacrity, and Second Wind</th>
+                    <th>Eclipse -> Gluttonous Greaves -> Death's Dance -> Immortal Treads</th>
+                    <th>Flash + Ignite</th>
+                    <th>Gnar is squishy in his mini form, so take advantage early by procing empowerment and trading aggressively.</th>
                 </tr>
                 <tr>
                     <!-- Row 5 -->
-                     <th>Mordekaiser <img src="images/mordekaiser-icon.png" alt="image of Mordekaiser"></th>
+                    <th>Mordekaiser <img src="images/mordekaiser-icon.png" alt="image of Mordekaiser"></th>
+                    <th>Empowerment, Brutal, Coup de Grace, Legend: Alacrity, and Second Wind</th>
+                    <th>Eclipse -> Gluttonous Greaves -> Maw of Malmortius -> Immortal Treads</th>
+                    <th>Flash + Ignite</th>
+                    <th>Mordekaiser has very telegraphed abilities that can be parried resulting in damage-nullification or counter-stunning.</th>
                 </tr>
                 <tr>
                     <!-- Row 6 -->
-                     <th>Nasus <img src="images/nasus-icon.png" alt="image of Nasus"></th>
+                    <th>Nasus <img src="images/nasus-icon.png" alt="image of Nasus"></th>
+                    <th>Empowerment, Brutal, Coup de Grace, Legend: Alacrity, and Second Wind</th>
+                    <th>Eclipse -> Gluttonous Greaves -> Death's Dance -> Immortal Treads</th>
+                    <th>Flash + Ignite</th>
+                    <th>Nasus scales better than Fiora, so Fiora must play aggresive early and deny Nasus farm.</th>
                 </tr>
                 <tr>
                     <!-- Row 7 -->
-                     <th>Teemo <img src="images/teemo-icon.png" alt="image of Teemo"></th>
+                    <th>Teemo <img src="images/teemo-icon.png" alt="image of Teemo"></th>
+                    <th>Fleet Footwork, Axiom Arcanist, Celerity, Nimbus Cloak, and Second Wind</th>
+                    <th>Eclipse -> Berserker's Greaves -> Maw of Malmortius -> Gunmetal Greaves</th>
+                    <th>Flash + Ignite</th>
+                    <th>Teemo is a lane bully who can blind Fiora which prevents her from dealing damage, so use hit-and-run tactics with the healing of fleet footwork and second wind to out-sustain Teemo.</th>
                 </tr>
 
             </table>
@@ -100,7 +160,7 @@
     </main>
     <!-- Footer -->
     <footer>
-        <div class="copyright">
+        <div class="notice">
             <p>Notice: This is not a real company. This website was created for a class project.</p>
             <p><a href="mailto:fundamentalfury@gmail.com">fundamentalfury@gmail.com</a></p>
         </div>
