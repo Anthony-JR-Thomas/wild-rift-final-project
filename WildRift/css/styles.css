@@ -53,7 +53,7 @@ figcaption {
 	font-weight: bold;
 }
 
-/* Style rules for fonts (Tinos, Oswald) and colors (gold, light pink, light blue, white, black) */
+/* Style rules for fonts (Tinos, Oswald) and colors (gold (important text), pink (links), blue (background color), white (text), black (navigation)) */
 body, th, p {
 	font-family: 'Tinos', Georgia, serif;
 }
@@ -63,13 +63,12 @@ body, th, p {
 }
 
 body {
-	background-color: #050505;
-	color: #0a192f;
+	background-color: #030404;
 }
 
 header {
-	background: linear-gradient(90deg, #f8d928b7, #00e1ff);
-	color: #030404;
+	background: linear-gradient(90deg, #000, #3c6ae8);
+	color: #c8aa6e;
 }
 
 nav {
@@ -78,6 +77,9 @@ nav {
 
 nav li {
 	border-right: 1px solid #3c6ae8;
+	border-top: 1px solid #3c6ae8;
+	border-bottom: 1px solid #3c6ae8;
+	border-left: 1px solid #3c6ae8;
 	color: #ffffff;
 }
 
@@ -86,8 +88,23 @@ nav li a {
 }
 
 main {
-	background-color: linear-gradient(#000, #3c6ae8);
+	background: linear-gradient(#000, #3c6ae8);
 	color: #f7f3f3;
+}
+
+main a:link, main a:visited  {
+	color: #00e1ff;
+}
+main a:hover, main a:active {
+	color: #f9a8d4;
+}
+
+footer .notice {
+	color: #ffffff;
+}
+
+main .welcome {
+	color: #e6d3a7;
 }
 
 /* Hide tab-desk class */
