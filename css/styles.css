@@ -16,11 +16,11 @@ img {
 	margin: 20px auto;
 }
 video {
-	width: 100%;
 	height: auto;
 	margin: 20px auto;
 	display: block;
-	width: 300px;
+	max-width: 450px;
+	width: 100%;
 }
 
 /* Style rule for box sizing applies to all elements */
@@ -31,9 +31,7 @@ video {
 /* Style rules for mobile viewport */
 aside {
 	text-align: center;
-	font-size: 1.5em;
-	font-weight: bold;
-	text-shadow: 3px 3px 10px;
+	font-size: 1em;
 }
 
 figure {
@@ -69,6 +67,8 @@ body {
 header {
 	background: linear-gradient(90deg, #000, #3c6ae8);
 	color: #c8aa6e;
+	text-align: center;
+	font-size: 1.5em;
 }
 
 nav {
@@ -81,10 +81,16 @@ nav li {
 	border-bottom: 1px solid #3c6ae8;
 	border-left: 1px solid #3c6ae8;
 	color: #ffffff;
+	display: block;
+	font-size: 2em;
 }
 
 nav li a {
 	color: #00e1ff;
+	display: block;
+	text-align: center;
+	padding: 0.5em 1em;
+	text-decoration: none;
 }
 
 main {
@@ -103,19 +109,13 @@ footer .notice {
 	color: #ffffff;
 }
 
-main .welcome {
+main .welcome, aside, main h3, caption {
 	color: #e6d3a7;
 }
 
 /* Hide tab-desk class */
 .tab-desk, #menu-links {
 	display: none;
-}
-
-/* Style rules for header content */
-header {
-	text-align: center;
-	font-size: 1.5em;
 }
 
 /* Style rules for navigation area */
@@ -145,18 +145,6 @@ nav ul {
 	text-align: center;
 }
 
-nav li {
-	display: block;
-	font-size: 2em;
-}
-
-nav li a {
-	display: block;
-	text-align: center;
-	padding: 0.5em 1em;
-	text-decoration: none;
-}
-
 /* Style rules for main content */
 main {
 	padding: 2%;
@@ -168,7 +156,7 @@ main p {
 	text-align: center;
 }
 
-main h2 {
+main h3 {
 	text-align: center;
 }
 
@@ -328,7 +316,7 @@ footer a {
 		grid-template-columns: auto auto auto auto;
 	}
 	/* Desktop Viewport: Style rules for table element */
-	#table {
+	table {
 		width: 70%;
 	}
 	/* Desktop Viewport: Style rules for form elements */
